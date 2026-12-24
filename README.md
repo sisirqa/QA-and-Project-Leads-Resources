@@ -1,54 +1,53 @@
 
 # QA-and-Project-Leads-Resources
 
-Welcome to **QA-and-Project-Leads-Resources**!
+A collection of QA and project-lead templates, guidelines and a worked example, in plain Markdown you can copy into any project.
 
-This repository provides resources and guidelines for QA and Project Leads. Our goal is to create a comprehensive collection of resources that will help QA and Project Leads improve their skills and knowledge.
+## Who this is for
 
-## Table of Contents
-- [Introduction](#introduction)
-- [Getting Started](#getting-started)
-- [Contributing](#contributing)
-- [Feedback](#feedback)
-- [License](#license)
-- [Code of Conduct](#code-of-conduct)
-- [Acknowledgments](#acknowledgments)
+QA engineers, QA leads and project leads on small software teams who want to take a feature from requirement to release without hunting for documents: write the story, agree the acceptance criteria, test it, report bugs, run UAT, plan the sprint and ship it - all with these files.
 
-## Introduction
+## Where to start
 
-This repository is a collection of resources and guidelines for QA and Project Leads. It includes templates, guidelines, and other resources that can help QA and Project Leads improve their skills and knowledge.
+- **Starting a feature?** Begin with the [user story template](QA-Resources/templates/user-story-template.md) and the [acceptance criteria template](QA-Resources/templates/acceptance-criteria-template.md), then the [test case template](QA-Resources/templates/test-case-template.md) - or read the [worked example](examples/password-reset/user-story.md) first to see the whole trail.
+- **Setting up a project?** Begin with the [risk register](ProjectLead-Resources/templates/risk-register-template.md) and the [test plan template](QA-Resources/templates/test-plan-template.md).
+- **About to ship?** Begin with the [release checklist](ProjectLead-Resources/templates/release-checklist-template.md) and the [UAT template](QA-Resources/templates/uat-template.md).
 
 ## What's Inside
 
-### Templates
+### Templates - QA
 Copy any template into your project and fill in the bracketed placeholders.
 
 - [User story template](QA-Resources/templates/user-story-template.md) - write small, valuable stories with acceptance criteria and a definition of ready
 - [Acceptance criteria template](QA-Resources/templates/acceptance-criteria-template.md) - given/when/then criteria covering happy paths, edge cases and errors
-- [UAT template](QA-Resources/templates/uat-template.md) - plan, run and sign off a user acceptance testing round
-- [Test plan template](QA-Resources/templates/test-plan-template.md) - scope, strategy, timeline and approval for a testing effort
 - [Test case template](QA-Resources/templates/test-case-template.md) - one repeatable test case with steps, expected results and a run record
 - [Traceability matrix template](QA-Resources/templates/traceability-matrix.md) - map every acceptance criterion to the test cases that cover it
+- [Test plan template](QA-Resources/templates/test-plan-template.md) - scope, strategy, timeline and approval for a testing effort
 - [Test scenario template](QA-Resources/templates/test-scenario-template.md) - document scenarios with steps, expected results and status
+- [UAT template](QA-Resources/templates/uat-template.md) - plan, run and sign off a user acceptance testing round
 - [Bug report template](QA-Resources/templates/bug-report-template.md) - report bugs reproducibly
 - [API test template](QA-Resources/templates/api-test-template.md) - test API endpoints and record results
+
+### Checklists - QA (topic files)
 - [Smoke test checklist](QA-Resources/templates/smoke-test-checklist.md) - quick sanity checks after a new build
 - [Accessibility checklist](QA-Resources/templates/accessibility-checklist.md) - check UI features for accessibility
-- [Additional resources](QA-Resources/templates/additional-resources.md) - links and further reading for QA leads
-
-### Project Lead Templates
-Copy any template into your project and fill in the bracketed placeholders.
-
-- [Sprint planning template](ProjectLead-Resources/templates/sprint-planning-template.md) - run the planning meeting, fill it in as the team talks
-- [Risk register template](ProjectLead-Resources/templates/risk-register-template.md) - track project risks from sprint start to closure
-- [Release checklist template](ProjectLead-Resources/templates/release-checklist-template.md) - walk a release from quality gates to go/no-go
-- [Status report template](ProjectLead-Resources/templates/status-report-template.md) - a one-page weekly update for stakeholders
-- [Retrospective template](ProjectLead-Resources/templates/retrospective-template.md) - capture lessons and actions at the end of each sprint
+- [Performance testing checklist](QA-Resources/templates/performance-testing-checklist.md) - load, stress and metrics to monitor
+- [Security testing checklist](QA-Resources/templates/security-testing-checklist.md) - authentication, vulnerabilities and data security
+- [Mobile testing checklist](QA-Resources/templates/mobile-testing-checklist.md) - devices, mobile features and network conditions
+- [Database testing guidelines](QA-Resources/templates/database-testing-guidelines.md) - integrity, performance, backup and recovery
+- [Additional QA topics](QA-Resources/templates/additional-qa-topics.md) - usability, test data, environments, defect management and metrics
 
 ### Guidelines
 - [Testing guidelines](QA-Resources/guidelines/testing-guidelines.md) - general QA practices for the team
 - [Test case writing guidelines](QA-Resources/guidelines/test-case-writing-guidelines.md) - how to write clear, repeatable test cases
 - [Test scenarios guidelines](QA-Resources/guidelines/test-scenarios-guidelines.md) - how to structure scenario coverage
+
+### Project Lead Templates
+- [Sprint planning template](ProjectLead-Resources/templates/sprint-planning-template.md) - run the planning meeting, fill it in as the team talks
+- [Risk register template](ProjectLead-Resources/templates/risk-register-template.md) - track project risks from sprint start to closure
+- [Release checklist template](ProjectLead-Resources/templates/release-checklist-template.md) - walk a release from quality gates to go/no-go
+- [Status report template](ProjectLead-Resources/templates/status-report-template.md) - a one-page weekly update for stakeholders
+- [Retrospective template](ProjectLead-Resources/templates/retrospective-template.md) - capture lessons and actions at the end of each sprint
 
 ### Worked Example
 One fictional feature ("Aurora Notes" password reset, US-1042) traced from requirement to release, using the templates above:
@@ -61,11 +60,14 @@ One fictional feature ("Aurora Notes" password reset, US-1042) traced from requi
 
 ## Getting Started
 
-To get started, simply clone this repository and start exploring. We've organized our resources into two folders: [templates](QA-Resources/templates/) and [guidelines](QA-Resources/guidelines/).
+Clone this repository and start exploring. Resources live in two folders:
+
+- [QA-Resources/templates](QA-Resources/templates/) and [QA-Resources/guidelines](QA-Resources/guidelines/) - QA material
+- [ProjectLead-Resources/templates](ProjectLead-Resources/templates/) - project lead material
 
 ## Contributing
 
-We welcome contributions from anyone who wants to help improve our resources and guidelines. To contribute, simply submit a pull request with your changes. We'll review your changes and provide feedback.
+We welcome contributions from anyone who wants to help improve our resources and guidelines. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to submit a template or change, and use the [issue template](.github/ISSUE_TEMPLATE/issue-template.md) when opening an issue. We'll review your changes and provide feedback.
 
 ## Feedback
 
@@ -90,4 +92,3 @@ We'd like to thank the following people for their contributions to this project:
 
 ![License](https://img.shields.io/badge/license-MIT-blue)
 ![Contributors](https://img.shields.io/github/contributors/sisirqa/QA-and-Project-Leads-Resources)
-

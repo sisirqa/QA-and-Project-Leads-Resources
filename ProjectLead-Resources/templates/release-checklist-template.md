@@ -12,7 +12,7 @@
 - [ ] All [Critical/Major] defects resolved or waived by the Product Owner (list waivers below)
 - [ ] Regression test cycle executed and passed; runs recorded in the [traceability matrix](../../QA-Resources/templates/traceability-matrix.md)
 - [ ] Performance benchmarks met for key journeys
-- [ ] Security checks on changed areas (see the security checklist in [additional resources](../../QA-Resources/templates/additional-resources.md))
+- [ ] Security checks on changed areas (see the [security testing checklist](../../QA-Resources/templates/security-testing-checklist.md))
 - [ ] Accessibility items re-checked if UI changed
 
 **Defect waivers:** [Defect ID, reason, approver - or none]
