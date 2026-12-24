@@ -1,6 +1,8 @@
 # Release and Requirements Prompts
 
 > **When to use:** ready-to-copy prompts around releases and requirement writing, each following the [AI prompt template](../templates/ai-prompt-template.md) format. Replace bracketed placeholders; keep inputs generic per the [data rules](../guidelines/ai-working-guidelines.md).
+>
+> This file is the source of truth for the [release-requirements skill](../skills/release-requirements/SKILL.md), which copies its prompts for AI assistants. Update both together; v1 (2026-12-24).
 
 ## Prompt 1: Draft release notes from a change list
 

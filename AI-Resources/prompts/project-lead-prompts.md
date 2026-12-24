@@ -1,6 +1,8 @@
 # Project Lead Prompts
 
 > **When to use:** ready-to-copy prompts for project-lead day-to-day work, each following the [AI prompt template](../templates/ai-prompt-template.md) format. Replace bracketed placeholders with your own text; keep it to [data rules](../guidelines/ai-working-guidelines.md) - board data and team names are fine in an approved tool, but strip anything the policy in your [usage policy](../templates/ai-usage-policy-template.md) forbids.
+>
+> This file is the source of truth for the [project-lead-ops skill](../skills/project-lead-ops/SKILL.md), which copies its prompts for AI assistants. Update both together; v1 (2026-12-24).
 
 ## Prompt 1: Seed a risk register from a project brief
 

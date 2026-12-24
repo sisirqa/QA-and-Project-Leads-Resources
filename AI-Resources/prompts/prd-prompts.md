@@ -1,6 +1,8 @@
 # PRD Prompts
 
 > **When to use:** ready-to-copy prompts for writing and reviewing Product Requirements Documents (PRDs), each following the [AI prompt template](../templates/ai-prompt-template.md) format. A PRD is deliberately broader than this repo's per-feature templates: use it when a feature is too big for one user story. Replace bracketed placeholders; keep inputs generic per the [data rules](../guidelines/ai-working-guidelines.md).
+>
+> This file is the source of truth for the [prd-work skill](../skills/prd-work/SKILL.md), which copies its prompts for AI assistants. Update both together; v1 (2026-12-24).
 
 ## Prompt 1: Draft a PRD skeleton from a problem statement
 
