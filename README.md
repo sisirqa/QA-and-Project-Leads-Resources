@@ -27,6 +27,8 @@ Copy any template into your project and fill in the bracketed placeholders.
 - [Acceptance criteria template](QA-Resources/templates/acceptance-criteria-template.md) - given/when/then criteria covering happy paths, edge cases and errors
 - [UAT template](QA-Resources/templates/uat-template.md) - plan, run and sign off a user acceptance testing round
 - [Test plan template](QA-Resources/templates/test-plan-template.md) - scope, strategy, timeline and approval for a testing effort
+- [Test case template](QA-Resources/templates/test-case-template.md) - one repeatable test case with steps, expected results and a run record
+- [Traceability matrix template](QA-Resources/templates/traceability-matrix.md) - map every acceptance criterion to the test cases that cover it
 - [Test scenario template](QA-Resources/templates/test-scenario-template.md) - document scenarios with steps, expected results and status
 - [Bug report template](QA-Resources/templates/bug-report-template.md) - report bugs reproducibly
 - [API test template](QA-Resources/templates/api-test-template.md) - test API endpoints and record results
@@ -44,6 +46,7 @@ One fictional feature ("Aurora Notes" password reset, US-1042) traced from requi
 - [User story](examples/password-reset/user-story.md)
 - [Acceptance criteria](examples/password-reset/acceptance-criteria.md)
 - [Test cases](examples/password-reset/test-cases.md)
+- [Traceability matrix](examples/password-reset/traceability-matrix.md)
 - [Bug report](examples/password-reset/bug-report.md)
 - [UAT sign-off](examples/password-reset/uat-signoff.md)
 
