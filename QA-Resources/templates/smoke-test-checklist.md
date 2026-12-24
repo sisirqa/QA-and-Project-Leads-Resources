@@ -131,7 +131,7 @@
 ### Issues Found
 | ID | Description | Severity | Status |
 |----|-------------|----------|---------|
-| 1  | [Issue description] | [High/Medium/Low] | [Open/Fixed] |
+| 1  | [Issue description] | [Critical/Major/Minor/Trivial] | [Open/Fixed] |
 
 ### Performance Notes
 - Load time observations:

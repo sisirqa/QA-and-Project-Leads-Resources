@@ -41,7 +41,7 @@
 [Same structure as TC-01]
 
 ## 6. Defects Found During UAT
-| Defect ID | Related TC | Severity (Critical/Major/Minor) | Description | Reported By | Status |
+| Defect ID | Related TC | Severity (Critical/Major/Minor/Trivial) | Description | Reported By | Status |
 |-----------|------------|----------------------------------|-------------|-------------|--------|
 | | | | | | |
 

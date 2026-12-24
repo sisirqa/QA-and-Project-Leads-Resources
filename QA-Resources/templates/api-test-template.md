@@ -11,7 +11,7 @@
 ### Endpoint Information
 **Name:** [Test Case Name]  
 **ID:** API_TC_[Number]  
-**Priority:** [P0/P1/P2/P3]  
+**Priority:** [High/Medium/Low]  
 **Method:** [GET/POST/PUT/DELETE/PATCH]  
 **Endpoint:** `[Base URL]/[endpoint]`  
 **Description:** [Brief description of what this API endpoint does]

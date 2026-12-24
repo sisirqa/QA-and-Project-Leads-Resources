@@ -230,8 +230,8 @@ For a full accessibility checklist, see the [accessibility checklist](accessibil
 
 ## Basic Information
 - ID: [Bug ID]
-- Priority: [P0/P1/P2/P3]
-- Severity: [Critical/Major/Minor]
+- Priority: [High/Medium/Low]
+- Severity: [Critical/Major/Minor/Trivial]
 - Component: [Component]
 - Version: [Version]
 
