@@ -1,6 +1,8 @@
 # QA Prompts
 
 > **When to use:** ready-to-copy prompts for QA daily work, each recorded in the [AI prompt template](../templates/ai-prompt-template.md) format. Replace bracketed placeholders with your own text - and keep the [data rules](../guidelines/ai-working-guidelines.md) in mind: invented examples only, no real customer data or product names.
+>
+> This file is the source of truth for the [qa-testing skill](../skills/qa-testing/SKILL.md), which copies its prompts for AI assistants. Update both together; v1 (2026-12-24).
 
 ## Prompt 1: Generate test ideas from acceptance criteria
 

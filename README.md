@@ -63,6 +63,13 @@ Guidance, templates and a prompt library for using AI assistants in QA and proje
 - [Release and requirements prompts](AI-Resources/prompts/release-and-requirements-prompts.md) - release notes, story and criteria drafting, UAT plan skeletons
 - [PRD prompts](AI-Resources/prompts/prd-prompts.md) - draft, critique and break down product requirements documents
 
+#### AI Skills
+Ready-to-install `SKILL.md` files that package the prompt library for AI coding assistants (Claude Code and similar tools) - see the [skills guide](AI-Resources/skills/README.md) for what they are, how to install them, and the deliberate duplication trade-off.
+- [qa-testing](AI-Resources/skills/qa-testing/SKILL.md) from [QA prompts](AI-Resources/prompts/qa-prompts.md)
+- [project-lead-ops](AI-Resources/skills/project-lead-ops/SKILL.md) from [project lead prompts](AI-Resources/prompts/project-lead-prompts.md)
+- [release-requirements](AI-Resources/skills/release-requirements/SKILL.md) from [release and requirements prompts](AI-Resources/prompts/release-and-requirements-prompts.md)
+- [prd-work](AI-Resources/skills/prd-work/SKILL.md) from [PRD prompts](AI-Resources/prompts/prd-prompts.md)
+
 #### Worked AI Example
 - [AI-assisted test case drafting](examples/ai-assisted-password-reset/prompt.md) - a prompt, the raw AI output, and the human-edited final for one feature's test cases
 
