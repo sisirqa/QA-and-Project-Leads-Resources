@@ -20,7 +20,7 @@ AI assistants are useful to QA engineers and project leads precisely where a hum
 | Retrospectives | Draft neutral, blameless versions of raised issues; suggest retro questions | Decide what the actions are | [retrospective](../../ProjectLead-Resources/templates/retrospective-template.md) |
 | Planning | Propose risks for a register from a project brief | Score, own, and review them | [risk register](../../ProjectLead-Resources/templates/risk-register-template.md) |
 
-Ready-to-copy prompt texts for each of these are being added to the prompt library (AI-Resources/prompts/, coming in the next build-out phase); until then, the [prompt writing guidelines](prompt-writing-guidelines.md) show how to compose them.
+Ready-to-copy prompt texts for each of these live in the prompt library: [QA prompts](../prompts/qa-prompts.md), [project lead prompts](../prompts/project-lead-prompts.md), [release and requirements prompts](../prompts/release-and-requirements-prompts.md) and [PRD prompts](../prompts/prd-prompts.md).
 
 ## 3. Where AI does not belong
 

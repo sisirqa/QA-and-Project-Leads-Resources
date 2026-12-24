@@ -57,6 +57,12 @@ Guidance, templates and a prompt library for using AI assistants in QA and proje
 - [AI prompt template](AI-Resources/templates/ai-prompt-template.md) - the format every recorded prompt in the library follows
 - [AI usage policy template](AI-Resources/templates/ai-usage-policy-template.md) - a team's one-page commitment: tools, data rules, human review
 
+#### Prompt Library
+- [QA prompts](AI-Resources/prompts/qa-prompts.md) - test ideas from criteria, regression scoping, bug triage and drafting
+- [Project lead prompts](AI-Resources/prompts/project-lead-prompts.md) - risk seeding, status reports, retro prep, sprint planning drafts
+- [Release and requirements prompts](AI-Resources/prompts/release-and-requirements-prompts.md) - release notes, story and criteria drafting, UAT plan skeletons
+- [PRD prompts](AI-Resources/prompts/prd-prompts.md) - draft, critique and break down product requirements documents
+
 ### Worked Example
 One fictional feature ("Aurora Notes" password reset, US-1042) traced from requirement to release, using the templates above:
 - [User story](examples/password-reset/user-story.md)
