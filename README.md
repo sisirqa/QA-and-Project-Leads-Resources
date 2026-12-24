@@ -63,6 +63,9 @@ Guidance, templates and a prompt library for using AI assistants in QA and proje
 - [Release and requirements prompts](AI-Resources/prompts/release-and-requirements-prompts.md) - release notes, story and criteria drafting, UAT plan skeletons
 - [PRD prompts](AI-Resources/prompts/prd-prompts.md) - draft, critique and break down product requirements documents
 
+#### Worked AI Example
+- [AI-assisted test case drafting](examples/ai-assisted-password-reset/prompt.md) - a prompt, the raw AI output, and the human-edited final for one feature's test cases
+
 ### Worked Example
 One fictional feature ("Aurora Notes" password reset, US-1042) traced from requirement to release, using the templates above:
 - [User story](examples/password-reset/user-story.md)

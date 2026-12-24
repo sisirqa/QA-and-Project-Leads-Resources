@@ -47,4 +47,4 @@ Before an AI draft becomes a real document:
 
 ## 6. A pattern that works
 
-The worked example (added in the next phase of the repo build-out, under `examples/ai-assisted-password-reset/`) shows the full loop on one real case: a prompt, the raw AI output, and the human-edited final - the honest distance between the two is what this guide is about.
+The [AI-assisted test case drafting example](../../examples/ai-assisted-password-reset/prompt.md) shows that distance on one real case: a prompt, the raw AI output, and the human-edited final.
