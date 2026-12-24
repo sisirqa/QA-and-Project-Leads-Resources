@@ -34,3 +34,12 @@
 ### Logs
 ```log
 [Relevant log entries]
+```
+
+## Impact
+- **Users Affected:** [All users / subset / single user]
+- **Business Impact:** [What breaks for the team or the customer]
+- **Workaround:** [How users can work around it, if at all]
+
+## Notes
+- [Anything else relevant: frequency, when it first appeared, related bugs]

@@ -93,7 +93,7 @@
    - User feedback
 
 ### Accessibility Testing
-[Already covered in previous template]
+For a full accessibility checklist, see the [accessibility checklist](accessibility-checklist.md).
 
 ## Test Data Management
 

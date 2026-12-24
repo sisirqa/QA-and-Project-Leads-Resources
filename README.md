@@ -41,7 +41,7 @@ Copy any template into your project and fill in the bracketed placeholders.
 
 ## Getting Started
 
-To get started, simply clone this repository and start exploring. We've organized our resources into separate folders for guidelines, templates, and resources.
+To get started, simply clone this repository and start exploring. We've organized our resources into two folders: [templates](QA-Resources/templates/) and [guidelines](QA-Resources/guidelines/).
 
 ## Contributing
 
