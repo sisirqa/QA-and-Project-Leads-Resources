@@ -36,6 +36,15 @@ Copy any template into your project and fill in the bracketed placeholders.
 - [Accessibility checklist](QA-Resources/templates/accessibility-checklist.md) - check UI features for accessibility
 - [Additional resources](QA-Resources/templates/additional-resources.md) - links and further reading for QA leads
 
+### Project Lead Templates
+Copy any template into your project and fill in the bracketed placeholders.
+
+- [Sprint planning template](ProjectLead-Resources/templates/sprint-planning-template.md) - run the planning meeting, fill it in as the team talks
+- [Risk register template](ProjectLead-Resources/templates/risk-register-template.md) - track project risks from sprint start to closure
+- [Release checklist template](ProjectLead-Resources/templates/release-checklist-template.md) - walk a release from quality gates to go/no-go
+- [Status report template](ProjectLead-Resources/templates/status-report-template.md) - a one-page weekly update for stakeholders
+- [Retrospective template](ProjectLead-Resources/templates/retrospective-template.md) - capture lessons and actions at the end of each sprint
+
 ### Guidelines
 - [Testing guidelines](QA-Resources/guidelines/testing-guidelines.md) - general QA practices for the team
 - [Test case writing guidelines](QA-Resources/guidelines/test-case-writing-guidelines.md) - how to write clear, repeatable test cases
