@@ -49,6 +49,14 @@ Copy any template into your project and fill in the bracketed placeholders.
 - [Status report template](ProjectLead-Resources/templates/status-report-template.md) - a one-page weekly update for stakeholders
 - [Retrospective template](ProjectLead-Resources/templates/retrospective-template.md) - capture lessons and actions at the end of each sprint
 
+### Working with AI
+Guidance, templates and a prompt library for using AI assistants in QA and project-lead work - drafts stay drafts, humans keep sign-off, no confidential data leaves your control.
+
+- [AI working guidelines](AI-Resources/guidelines/ai-working-guidelines.md) - where AI helps day to day, where it does not belong, and the data rules
+- [Prompt writing guidelines](AI-Resources/guidelines/prompt-writing-guidelines.md) - how to turn a throwaway prompt into a reusable team asset
+- [AI prompt template](AI-Resources/templates/ai-prompt-template.md) - the format every recorded prompt in the library follows
+- [AI usage policy template](AI-Resources/templates/ai-usage-policy-template.md) - a team's one-page commitment: tools, data rules, human review
+
 ### Worked Example
 One fictional feature ("Aurora Notes" password reset, US-1042) traced from requirement to release, using the templates above:
 - [User story](examples/password-reset/user-story.md)
