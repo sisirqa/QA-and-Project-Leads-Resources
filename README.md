@@ -39,6 +39,14 @@ Copy any template into your project and fill in the bracketed placeholders.
 - [Test case writing guidelines](QA-Resources/guidelines/test-case-writing-guidelines.md) - how to write clear, repeatable test cases
 - [Test scenarios guidelines](QA-Resources/guidelines/test-scenarios-guidelines.md) - how to structure scenario coverage
 
+### Worked Example
+One fictional feature ("Aurora Notes" password reset, US-1042) traced from requirement to release, using the templates above:
+- [User story](examples/password-reset/user-story.md)
+- [Acceptance criteria](examples/password-reset/acceptance-criteria.md)
+- [Test cases](examples/password-reset/test-cases.md)
+- [Bug report](examples/password-reset/bug-report.md)
+- [UAT sign-off](examples/password-reset/uat-signoff.md)
+
 ## Getting Started
 
 To get started, simply clone this repository and start exploring. We've organized our resources into two folders: [templates](QA-Resources/templates/) and [guidelines](QA-Resources/guidelines/).
