@@ -66,6 +66,9 @@ Guidance, templates and a prompt library for using AI assistants in QA and proje
 #### Worked AI Example
 - [AI-assisted test case drafting](examples/ai-assisted-password-reset/prompt.md) - a prompt, the raw AI output, and the human-edited final for one feature's test cases
 
+### Team Playbook
+- [Team playbook: one feature, requirement to release](playbook/team-playbook.md) - the whole cycle narrated chapter by chapter on the same fictional feature as the examples folder, with links to every template and its worked instance
+
 ### Worked Example
 One fictional feature ("Aurora Notes" password reset, US-1042) traced from requirement to release, using the templates above:
 - [User story](examples/password-reset/user-story.md)
